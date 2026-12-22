@@ -1,6 +1,6 @@
 # Exoplanet Detection with AI
 
-Classifying Kepler Objects of Interest (KOI) as **Confirmed exoplanets** or **False Positives** with five machine learning algorithms (Naive Bayes, SVM, KNN, Random Forest, Decision Tree),.
+Classifying Kepler Objects of Interest (KOI) as **Confirmed exoplanets** or **False Positives** with five machine learning algorithms (Naive Bayes, SVM, KNN, Random Forest, Decision Tree).
 
 ## Background
 
